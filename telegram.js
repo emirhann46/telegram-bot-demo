@@ -15,7 +15,7 @@ bot.on('message', async(msg) =>{
             })
         }
         break;
-        case 'ikra':
+        case 'photo':
             bot.sendPhoto(chatId,"https://ichef.bbci.co.uk/news/640/cpsprodpb/10189/production/_100092956_gettyimages-862701736.jpg")
             break;
         case 'video':
